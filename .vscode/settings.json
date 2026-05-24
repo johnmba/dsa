@@ -1,0 +1,25 @@
+
+{
+    // Disable general code suggestions and autocomplete drop-downs
+    "editor.suggestOnTriggerCharacters": false,
+    "editor.quickSuggestions": {
+        "other": "off",
+        "comments": "off",
+        "strings": "off"
+    },
+    "editor.acceptSuggestionOnEnter": "off",
+    "editor.tabCompletion": "off",
+    "editor.wordBasedSuggestions": "off",
+
+    // Disable Python-specific IntelliSense and type checking
+    "python.analysis.autoImportCompletions": false,
+    "python.analysis.typeCheckingMode": "off",
+
+    // Disable inline AI completions (GitHub Copilot, Tabnine, etc.)
+    "editor.inlineSuggest.enabled": false,
+
+    // Turn off automatic closing of brackets and quotes
+    "editor.autoClosingBrackets": "never",
+    "editor.autoClosingQuotes": "never",
+    "editor.autoSurround": "never"
+}
